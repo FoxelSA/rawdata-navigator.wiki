@@ -6,7 +6,7 @@ On the upper left corner, the selector allows you to choose a raw dataset. They 
 
 ## Segments
 
-Segments can be selected and displayed individualy or grouped. By default none is selected meaning every segment of the dataset shown must be displayed.
+Segments are parts automatically detected of a dataset based on the acquisition logs. To improve readability of crossed and superposed segments they are represented by differentiated colors. Segments can be selected and displayed individualy or grouped. By default none are selected meaning every segment of the dataset shown must be displayed.
 
 <p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/img/interface_segments.png?raw=true" width="512" height="300" /></p>
 
