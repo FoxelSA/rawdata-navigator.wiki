@@ -1,7 +1,3 @@
-## Layers
-
-Map layers (base maps) can be selected on the upper right corner of the screen.
-
 ## Datasets
 
 On the upper left corner, the selector allows you to choose a raw dataset. They are splitted by camera MAC addresses and ordered by date. If available, a small and human-readable description is also displayed.
@@ -27,3 +23,7 @@ Markers represents each pose of a segment, as an icon in a circle. Check icons m
 Clicking on a marker displays information related to its pose like geo-position, status, date and preview. The preview can be coloured or grayscaled if the segment was processed without debaying. The preview itself is part of a timelapse video of the whole segment (valid poses only). Clicking on the preview plays the video - in an infinite loop - as the pose information and map position will be updated accordingly to the current videoframe.
 
 Jumping from a pose to another of the same segment is possible from above the preview using the _PREV_ and _NEXT_ buttons which basically moves you one pose before of after the current one. You can also use the _JUMP TO_ text input by indicating the pose number you want to jump on then pressing the _ENTER_ key.
+
+## Layers
+
+Map layers (base maps) can be selected on the upper right corner of the screen.
