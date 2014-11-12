@@ -11,7 +11,7 @@ _rawdata-navigator_ is currently under development, the latest version is the la
 _rawdata-navigator_ has been tested on Ubuntu 14.04 LTS and comes with the following package dependencies:
 
 * __apache2__
-* __php5__ (5.5.9, but must works since release 5.3.0)__
+* __php5__ (5.5.9, but must works since release 5.3.0)
 * __php5-json__
 
 ## Installation
