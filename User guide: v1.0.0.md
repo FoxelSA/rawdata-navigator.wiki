@@ -4,7 +4,7 @@ Using your browser (Firefox and Chromium/ Google Chrome are recommended), go to 
 
     http://localhost/rawdata-navigator/
 
-If the data mount-point is not _/data/_ on your setup, your can specify it using the _storage_ argument:
+If the data mount-point is not _/data/_ on your setup, specify it using the _storage_ argument:
 
     http://localhost/rawdata-navigator/?storage=/your/data/mount-point/
 
