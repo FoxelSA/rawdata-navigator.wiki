@@ -1,6 +1,6 @@
 ## Usage
 
-Using your browser (Firefox and Chromium/ Google Chrome are recommended), go to the following address:
+Using your browser, go to the following address:
 
     http://localhost/rawdata-navigator/
 
