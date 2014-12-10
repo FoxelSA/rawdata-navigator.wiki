@@ -12,7 +12,7 @@ _rawdata-navigator_ has been tested on Ubuntu 14.04 LTS and comes with the follo
 
 ## Installation
 
-Go to Apache2's document root:
+Go to Apache's document root:
 
     $ cd /var/www/html/
 
@@ -20,6 +20,6 @@ Clone the repository using the command:
 
     $ git clone https://github.com/FoxelSA/rawdata-navigator.git
 
-Your data mount-point must be accessible by Apache. Create a symbolic link named _data_ to your data mount-point (replace _/data/_ by anything according to your setup) in Apache2's document root:
+Your data mount-point must be accessible by Apache. Create a symbolic link named _data_ to your data mount-point (replace _/data/_ by anything according to your setup) in Apache's document root:
 
     $ ln -s /data/ data
