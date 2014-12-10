@@ -1,0 +1,59 @@
+## Usage
+
+Using your browser (Firefox and Chromium/ Google Chrome are recommended), go to the following address:
+
+    http://localhost/rawdata-navigator/
+
+If the data mount-point is not _/data/_ on your setup, you can specify it using the _mountpoint_ argument:
+
+    http://localhost/rawdata-navigator/?mountpoint=/your/data/mount-point/
+
+If the data mount-point is not accessible by Apache via a _data_ symbolic link, you can specify it using the _hostpoint_ argument:
+
+    http://localhost/rawdata-navigator/?hostpoint=/your/symbolic/link/
+
+## Datasets
+
+On the upper left corner, the selector allows you to choose a raw dataset. They are splitted by camera MAC addresses and ordered by date. If available, a small and human-readable description is also displayed.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_datasets.png?raw=true" width="512" height="250" /></p>
+
+## Segments
+
+Segments are parts automatically detected of a dataset based on the acquisition logs. To improve readability of crossed and superposed segments they are represented by differentiated colors. Segments can be selected and displayed individualy or grouped. By default none are selected meaning every segment of the dataset shown must be displayed.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_segments.png?raw=true" width="512" height="300" /></p>
+
+To select a single segment you can either click on the track of the segment, represented by the line connecting markers (poses), or click on the corresponding timeline block.
+
+Using the timeline, you can also (de)select multiple segments by holding the _SHIFT_ or _CTRL_ key (depending on your browser) while clicking on timeline blocks. To quickly deselect all segments, simply click on the timeline background.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_timeline.png?raw=true" width="512" height="85" /></p>
+
+## Clusters
+
+Clusters are a performance-oriented way to display multiple close markers (poses) on the map. They are represented by a number in a circle, indicating how many markers are gathered around this point.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_clusters.png?raw=true" width="512" height="300" /></p>
+
+Clicking on a cluster zooms the map and distribute it in independant markers or smaller clusters. If some markers shares the same geoposition, the cluster will zoom on it then explode each marker allowing the user to easily select them.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_spiderify.png?raw=true" width="512" height="300" /></p>
+
+## Markers
+
+Markers represents each pose of a segment, as an icon in a circle. Check icons means the pose is valid as all sensors images are available, warning icons means the pose is invalid because some sensors images are corrupted, while cross icons means the pose is invalid because some sensors images are not available.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_markers.png?raw=true" width="512" height="350" /></p>
+
+Clicking on a marker displays information related to its pose like geo-position, status, date and preview. The preview can be coloured or grayscaled if the segment was processed without debaying. The preview itself is part of a timelapse video of the whole segment (valid poses only). Clicking on the preview plays the video - in an infinite loop - as the pose information and map position will be updated accordingly to the current videoframe.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_infopanel.png?raw=true" width="512" height="182" /></p>
+
+Jumping from a pose to another of the same segment is possible from above the preview using the _PREV_ and _NEXT_ buttons which basically moves you one pose before of after the current one. You can also use the _JUMP TO_ text input by indicating the pose number you want to jump on then pressing the _ENTER_ key.
+
+## Layers
+
+Map layers (base maps) can be selected on the upper right corner of the screen.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_layers.png?raw=true" width="512" height="250" /></p>
