@@ -1,10 +1,10 @@
 ## Usage
 
-Using your browser (Firefox and Chromium/ Google Chrome are recommended), go to the following address:
+Using your browser, go to the following address:
 
     http://localhost/rawdata-navigator/
 
-If the data mount-point is not _/data/_ on your setup, you can specify it using the _mountpoint_ argument:
+If the data mount-point is not _/data/_ on your setup, specify it using the _mountpoint_ argument:
 
     http://localhost/rawdata-navigator/?mountpoint=/your/data/mount-point/
 
