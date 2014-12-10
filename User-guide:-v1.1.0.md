@@ -14,9 +14,9 @@ If the data mount-point is not accessible by Apache via a _data_ symbolic link, 
 
 ## Datasets
 
-On the upper left corner, the selector allows you to choose a raw dataset. They are splitted by camera MAC addresses and ordered by date. If available, a small and human-readable description is also displayed.
+On the upper left corner, the selector allows you to choose a raw dataset. They are ordered by decreasing date (allocation timestamp) independently of the camera to which it belongs, but the camera MAC address is displayed below the allocation timestamp. If available, a small and human-readable description is also displayed.
 
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_datasets.png?raw=true" width="512" height="250" /></p>
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.1.0/img/interface_datasets.png?raw=true" width="512" height="259" /></p>
 
 ## Segments
 
@@ -48,7 +48,7 @@ Markers represents each pose of a segment, as an icon in a circle. Check icons m
 
 Clicking on a marker displays information related to its pose like geo-position, status, date and preview. The preview can be coloured or grayscaled if the segment was processed without debaying. The preview itself is part of a timelapse video of the whole segment (valid poses only). Clicking on the preview plays the video - in an infinite loop - as the pose information and map position will be updated accordingly to the current videoframe.
 
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_infopanel.png?raw=true" width="512" height="182" /></p>
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.1.0/img/interface_infopanel.png?raw=true" width="512" height="183" /></p>
 
 Jumping from a pose to another of the same segment is possible from above the preview using the _PREV_ and _NEXT_ buttons which basically moves you one pose before of after the current one. You can also use the _JUMP TO_ text input by indicating the pose number you want to jump on then pressing the _ENTER_ key.
 
@@ -56,4 +56,4 @@ Jumping from a pose to another of the same segment is possible from above the pr
 
 Map layers (base maps) can be selected on the upper right corner of the screen.
 
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_layers.png?raw=true" width="512" height="250" /></p>
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.1.0/img/interface_layers.png?raw=true" width="512" height="250" /></p>
