@@ -1,3 +1,13 @@
+## Usage
+
+Using your browser (Firefox and Chromium/ Google Chrome are recommended), go to the following address:
+
+    http://localhost/rawdata-navigator/
+
+If the data mount-point is not _/data/_ on your setup, your can specify it using the _storage_ argument:
+
+    http://localhost/rawdata-navigator/?storage=/your/data/mount-point/
+
 ## Datasets
 
 On the upper left corner, the selector allows you to choose a raw dataset. They are splitted by camera MAC addresses and ordered by date. If available, a small and human-readable description is also displayed.
