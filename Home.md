@@ -19,7 +19,3 @@ Go to Apache's document root:
 Clone the repository using the command:
 
     $ git clone https://github.com/FoxelSA/rawdata-navigator.git
-
-Your data mount-point must be accessible by Apache. Create a symbolic link named _data_ to your data mount-point (replace _/data/_ by anything according to your setup) in Apache's document root:
-
-    $ ln -s /data/ data
