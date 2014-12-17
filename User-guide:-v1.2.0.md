@@ -32,7 +32,7 @@ When the mouse is over a segment a small tooltip is shown with a few information
 
 <p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_timeline_tooltip.png?raw=true" width="512" height="71" /></p>
 
-Left-click on a timeline block to select a specific segment and hide the others from the map. You can also (de)select multiple segments by holding the _SHIFT_ or _CTRL_ key (depending on your browser) while left-clicking on timeline blocks. To quickly deselect all segments (then have all segments back on the map), simply click on the timeline background.
+Left-click on a timeline block to select a specific segment and hide the others from the map. You can also (de)select multiple segments by holding the _SHIFT_ or _CTRL_ key (depending on your browser) while left-clicking on timeline blocks. Selected blocks are shown in yellow. To quickly deselect all segments (then have all segments back on the map), simply click on the timeline background.
 
 <p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_timeline_selection.png?raw=true" width="512" height="85" /></p>
 
