@@ -22,9 +22,21 @@ Segments are parts automatically detected of a dataset based on the acquisition 
 
 To select a single segment you can either click on the track of the segment, represented by the line connecting markers (poses), or click on the corresponding timeline block.
 
-Using the timeline, you can also (de)select multiple segments by holding the _SHIFT_ or _CTRL_ key (depending on your browser) while clicking on timeline blocks. To quickly deselect all segments, simply click on the timeline background.
+## Timeline
 
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_timeline.png?raw=true" width="512" height="85" /></p>
+Segments are represented as blocks on the timeline showing acquisition starts to acquisition ends.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_timeline.png?raw=true" width="512" height="85" /></p>
+
+When the mouse is over a segment a small tooltip is shown with a few information about the segment, like the total number of poses, the number of valid/ trashed and corrupted poses, GPS availability, splitting status, previews availability and type.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_timeline_tooltip.png?raw=true" width="512" height="71" /></p>
+
+Left-click on a timeline block to select a specific segment and hide the others from the map. You can also (de)select multiple segments by holding the _SHIFT_ or _CTRL_ key (depending on your browser) while left-clicking on timeline blocks. To quickly deselect all segments (then have all segments back on the map), simply click on the timeline background.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_timeline_selection.png?raw=true" width="512" height="85" /></p>
+
+Right-clicking a timeline block opens the information panel (see below) on the first valid pose of the segment video. If there is no video available, the information panel simply opens on the first pose of the segment.
 
 ## Clusters
 
@@ -49,6 +61,10 @@ Clicking on a marker displays information related to its pose like geo-position,
 <p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.1.0/img/interface_infopanel.png?raw=true" width="512" height="183" /></p>
 
 Jumping from a pose to another of the same segment is possible from above the preview using the _PREV_ and _NEXT_ buttons which basically moves you one pose before of after the current one. You can also use the _JUMP TO_ text input by indicating the pose number you want to jump on then pressing the _ENTER_ key.
+
+When the information panel is open, the timeline block related to the segment is shown with bold borders to differentiate it from the others.
+
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_timeline_active.png?raw=true" width="512" height="85" /></p>
 
 ## Layers
 
