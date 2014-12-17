@@ -62,7 +62,7 @@ Clicking on a marker displays information related to its pose like geo-position,
 
 Jumping from a pose to another of the same segment is possible from above the preview using the _PREV_ and _NEXT_ buttons which basically moves you one pose before of after the current one. You can also use the _JUMP TO_ text input by indicating the pose number you want to jump on then pressing the _ENTER_ key.
 
-Opened segment information panel is now reflected in the timeline with bold borders to differentiate it.
+Opened segment information panel is reflected in the timeline with bold borders.
 
 <p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_timeline_active.png?raw=true" width="512" height="85" /></p>
 
