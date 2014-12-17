@@ -42,6 +42,8 @@ Markers represents each pose of a segment, as an icon in a circle. Check icons m
 
 <p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_markers.png?raw=true" width="512" height="350" /></p>
 
+## Information Panel
+
 Clicking on a marker displays information related to its pose like geo-position, status, date and preview. The preview can be coloured or grayscaled if the segment was processed without debaying. The preview itself is part of a timelapse video of the whole segment (valid poses only). Clicking on the preview plays the video - in an infinite loop - as the pose information and map position will be updated accordingly to the current videoframe.
 
 <p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.1.0/img/interface_infopanel.png?raw=true" width="512" height="183" /></p>
