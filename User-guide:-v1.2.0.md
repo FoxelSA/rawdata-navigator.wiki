@@ -70,4 +70,4 @@ Opened segment information panel is reflected in the timeline with bold borders.
 
 Map layers (base maps) can be selected on the upper right corner of the screen.
 
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.1.0/img/interface_layers.png?raw=true" width="512" height="250" /></p>
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_layers.png?raw=true" width="512" height="250" /></p>
