@@ -6,7 +6,7 @@ _rawdata-navigator_ is a web-based human-understandable interface dedicated to n
 
 _rawdata-navigator_ has been tested on Ubuntu 14.04 LTS and comes with the following package dependencies:
 
-* __apache2__
+* __apache2__ with _mod_headers_
 * __php5__ (5.5.9, but must works since release 5.3.0)
 * __php5-json__
 
