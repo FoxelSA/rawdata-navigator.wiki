@@ -19,7 +19,3 @@ Go to Apache's document root:
 Clone the repository using the command:
 
     $ git clone https://github.com/FoxelSA/rawdata-navigator.git
-
-## User guide
-
-View the current stable release [user guide](User-guide:-v1.2.0).
