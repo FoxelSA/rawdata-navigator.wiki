@@ -10,15 +10,15 @@ If the data mount-point is not _/data/_ on your setup, specify it using the _mou
 
 ## Datasets
 
-On the upper left corner, the selector allows you to choose a raw dataset. They are ordered by decreasing date (allocation timestamp) independently of the camera to which it belongs, but the camera MAC address is displayed below the allocation timestamp. If available, a small and human-readable description is also displayed.
+On the top of the screen, the selector allows you to choose a raw dataset. They are ordered by decreasing date (allocation timestamp) independently of the camera to which it belongs, but the camera MAC address is displayed below the allocation timestamp. If available, a small and human-readable description is also displayed.
 
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.1.0/img/interface_datasets.png?raw=true" width="512" height="259" /></p>
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.3.0/img/interface_datasets.png?raw=true" width="512" height="259" /></p>
 
 ## Segments
 
 Segments are parts automatically detected of a dataset based on the acquisition logs. To improve readability of crossed and superposed segments they are represented by differentiated colors. Segments can be selected and displayed individualy or grouped. By default none are selected meaning every segment of the dataset shown must be displayed.
 
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.0.0/img/interface_segments.png?raw=true" width="512" height="300" /></p>
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.3.0/img/interface_segments.png?raw=true" width="512" height="300" /></p>
 
 To select a single segment you can either click on the track of the segment, represented by the line connecting markers (poses), or click on the corresponding timeline block.
 
