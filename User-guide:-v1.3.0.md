@@ -56,15 +56,13 @@ Markers represents each pose of a segment, as an icon in a circle. Check icons m
 
 ## Information Panel
 
-Clicking on a marker displays information related to its pose like geo-position, orientation, status, date and preview. The preview can be coloured or grayscaled if the segment was processed without debaying. The preview itself is part of a timelapse video of the whole segment (valid poses only). Clicking on the preview plays the video - in an infinite loop - as the pose information and map position will be updated accordingly to the current videoframe.
+Clicking on a marker displays information related to its pose like geo-position, orientation, status, date, preview and a map overview of the segment it belongs to. The preview can be coloured or grayscaled if the segment was processed without debaying. The preview itself is part of a timelapse video of the whole segment (valid poses only). Clicking on the preview plays the video - in an infinite loop - as the pose information and map position will be updated accordingly to the current videoframe.
 
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.1.0/img/interface_infopanel.png?raw=true" width="512" height="183" /></p>
+<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.3.0/img/interface_infopanel.png?raw=true" width="512" height="543" /></p>
 
 Jumping from a pose to another of the same segment is possible from above the preview using the _PREV_ and _NEXT_ buttons which basically moves you one pose before of after the current one. You can also use the _JUMP TO_ text input by indicating the pose number you want to jump on then pressing the _ENTER_ key.
 
 Opened segment information panel is reflected in the timeline with bold borders.
-
-<p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.2.0/img/interface_timeline_active.png?raw=true" width="512" height="85" /></p>
 
 ## Layers
 
