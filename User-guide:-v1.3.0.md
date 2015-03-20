@@ -50,7 +50,7 @@ Clicking on a cluster zooms the map and distribute it in independant markers or 
 
 ## Markers
 
-Markers represents each pose of a segment, as an icon in a circle. Checked icons means the pose is valid as all sensors images are available, bug icons means the pose is invalid because some sensors images are corrupted, warning icons means the pose is invalid because some sensors images are not available, while gears icons means the associated MOV file has not been splitted.
+Markers represents each pose of a segment, as an icon in a circle. Checked icons means the pose is valid as all sensors images are available, bug icons means the pose is invalid because some sensors images are corrupted, warning icons means the pose is invalid because some sensors images are not available, while gears icons means the pose is unknown a.k.a. not processed.
 
 <p align="center"><img src="https://github.com/FoxelSA/rawdata-navigator/blob/master/doc/wiki/v1.3.0/img/interface_markers.png?raw=true" width="512" height="350" /></p>
 
